@@ -137,3 +137,7 @@ Farmware is licensed under the [MIT License](LICENSE).
 
 The goal of this project is to give small farmers a fighting chance to make their farms viable businesses without spending outrageous amounts on proprietary systems.
 Farmware aims to provide a far superior solution for a fraction of the cost, democratizing access to precision agriculture technology.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
